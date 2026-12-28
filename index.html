@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Syeda Vault | Customized Bracelets &amp; Handmade Gifts in Rawalpindi</title>
+<meta name="description" content="Handmade customized bracelets, necklaces, cards, ribbon and hijab bouquets in Rawalpindi and Islamabad. Cash on delivery.">
+<meta name="theme-color" content="#12352b">
+<!-- Paste your Google Analytics 4 tag here (see README, step 3) -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar">Handmade in Rawalpindi · Delivery in Rawalpindi &amp; Islamabad · Cash on delivery</div>
+<header class="site">
+  <a class="logo" href="index.html">Syeda <em>Vault</em></a>
+  <button class="icon menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav id="nav">
+    <a href="#shop">Shop</a><a href="#order">How to order</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="blog.html">Blog</a>
+  </nav>
+  <button class="bag" data-open-cart aria-label="Open cart">Cart <span class="count">0</span></button>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="hero-copy">
+    <p class="tag">Handmade · Customized · Made with love</p>
+    <h1>Customized gifts, <em>made just for you</em></h1>
+    <p>Pick your colours and we make it by hand. Bracelets from Rs. 350, with cash on delivery.</p>
+    <div class="actions"><a class="btn" href="#shop">Shop the collection</a><a class="btn ghost order" data-item="Custom gift" href="#">Order a custom gift</a></div>
+  </div>
+  <div class="hero-art">
+    <img class="arch" src="images/hero-bouquet.jpg" alt="Pink ribbon rose bouquet">
+    <figure class="pearl one"><img src="images/pearl-bracelets.jpg" alt="Syeda Vault beaded bracelets"></figure>
+    <figure class="pearl two"><img src="images/hijab-bouquet.jpg" alt="Syeda Vault hijab bouquet"></figure>
+  </div>
+</section>
+<div class="strip"><span>Made to order</span><span>Your colours</span><span>Cash on delivery</span><span>Rawalpindi &amp; Islamabad</span></div>
+
+<section id="ribbons"><p class="tag">Our signature</p><h2>Ribbon <em>bouquets</em></h2><p class="lead">Roses made from ribbon, in your colours.</p><div class="grid" id="ribbon-grid"></div><a class="btn ghost" href="#shop" data-cat="Ribbon Bouquets">View all ribbon bouquets</a></section>
+
+<section id="categories"><h2>Open the <em>vault</em></h2><p class="lead">Choose a drawer and find your little treasure.</p><div class="tiles"><a class="tile reveal" href="#shop" data-cat="Ribbon Bouquets"><img src="images/bouquet-red-blush.jpg" alt="" loading="lazy"><span>Ribbon Bouquets</span></a><a class="tile reveal" href="#shop" data-cat="Bracelets"><img src="images/daisy-bracelets.jpg" alt="" loading="lazy"><span>Bracelets</span></a><a class="tile reveal" href="#shop" data-cat="Jewellery"><img src="images/flower-necklaces.jpg" alt="" loading="lazy"><span>Jewellery</span></a><a class="tile reveal" href="#shop" data-cat="Bouquets"><img src="images/hijab-bouquet.jpg" alt="" loading="lazy"><span>Bouquets</span></a><a class="tile reveal" href="#shop" data-cat="Cards &amp; Gifts"><img src="images/birthday-card.jpg" alt="" loading="lazy"><span>Cards &amp; Gifts</span></a><a class="tile reveal" href="#shop" data-cat="Accessories"><img src="images/bow-keychain.jpg" alt="" loading="lazy"><span>Accessories</span></a></div></section>
+
+<section class="soft"><h2>Featured <em>favourites</em></h2><p class="lead">A few pieces we love to make.</p><div class="grid" id="featured"></div></section>
+
+<section class="promos">
+  <article class="promo reveal"><p class="tag">The gift pair</p><h3>A bracelet + a card</h3><p>A thoughtful present from about Rs. 850.</p><button class="btn" data-bundle="beaded-bracelets,custom-cards">Add both to cart</button></article>
+  <article class="promo alt reveal"><p class="tag">For big celebrations</p><h3>Bouquets that stay</h3><p>Ribbon flowers from Rs. 1,000 and hijab bouquets from Rs. 3,000.</p><a class="btn ghost" href="#shop" data-cat="Ribbon Bouquets">Shop ribbon bouquets</a></article>
+</section>
+
+<section id="shop">
+  <h2>Our <em>collection</em></h2><p class="lead">Final price depends on your customization.</p>
+  <div class="toolbar">
+    <label class="search"><span class="sr">Search products</span><input type="search" id="q" placeholder="Search bracelets, bouquets, cards…"></label>
+    <label><span class="sr">Price range</span><select id="price"><option value="">Any price</option><option value="0-500">Up to Rs. 500</option><option value="501-1500">Rs. 501 to 1,500</option><option value="1501-999999">Above Rs. 1,500</option><option value="ask">Price on request</option></select></label>
+    <label><span class="sr">Sort by</span><select id="sort"><option value="">Our order</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="name">Name: A to Z</option></select></label>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Product category"></div>
+  <p id="result-count" class="muted" aria-live="polite"></p>
+  <div class="grid" id="products"></div>
+  <p id="empty" hidden>Nothing matches yet. <button class="link" id="reset">Clear filters</button></p>
+  <noscript><p>Please turn on JavaScript to see the collection, or message <a href="https://instagram.com/syeda_vault">@syeda_vault</a>.</p></noscript>
+</section>
+
+<section id="order" class="soft"><h2>How to <em>order</em></h2>
+  <div class="steps"><div class="reveal"><b>1</b><h3>Message us</h3><p>Fill your cart and send it on WhatsApp with your colours and occasion.</p></div><div class="reveal"><b>2</b><h3>Confirm details</h3><p>We agree the price, delivery charge and date.</p></div><div class="reveal"><b>3</b><h3>Pay on delivery</h3><p>An inDrive rider delivers and you pay in cash.</p></div></div></section>
+
+<section id="about" class="about">
+  <img class="reveal" src="images/about-bouquet.jpg" alt="Red and pink ribbon rose bouquet" loading="lazy">
+  <div class="reveal"><h2>About <em>Syeda Vault</em></h2>
+    <p>Syeda Vault is a small handmade gift shop serving Rawalpindi and Islamabad. We make bracelets, necklaces, cards, envelopes and bouquets that are shaped around the person receiving them.</p>
+    <p>Tell us her favourite colour, a name or an occasion, and we build the gift from there.</p>
+    <ul><li>Made to order, by hand</li><li>Your colours and your message</li><li>Pay cash when it arrives</li></ul></div>
+</section>
+
+<section id="reviews" class="soft"><h2>Kind <em>words</em></h2><p class="lead" id="review-lead"></p><div class="reviews" id="review-list"></div><a class="btn ghost" id="review-btn" href="#">Share your review</a></section>
+
+<section id="faq"><h2>Good to <em>know</em></h2><div class="faq">
+    <details><summary>Can I choose my own colours?</summary><p>Yes. Add your colours, name or message in the note when you order. Screenshots of designs you like help too.</p></details>
+    <details><summary>Why is the price shown as “From”?</summary><p>The final price depends on your customization and materials. We agree it with you before work starts.</p></details>
+    <details><summary>How do I pay?</summary><p>Cash on delivery. You pay when your order reaches you.</p></details>
+    <details><summary>Where do you deliver?</summary><p>Rawalpindi and Islamabad. An inDrive rider brings your order, and we confirm the delivery charge with you first.</p></details>
+    <details><summary>How early should I order?</summary><p>Handmade items take time, so order several days ahead, especially around Eid and graduation season.</p></details>
+    <details><summary>How do I care for beaded pieces?</summary><p>Keep them away from water, perfume and lotion. Store flat in a small pouch and wipe with a soft, dry cloth.</p></details>
+</div></section>
+
+<section id="contact" class="soft"><h2>Contact <em>us</em></h2><p class="lead">Questions, custom ideas or bulk favours? Say hello.</p>
+  <div class="contact">
+    <div class="info"><p><b>WhatsApp</b><br><a data-social="whatsapp" href="#" id="wa-label">Chat with us</a></p><p><b>Instagram</b><br><a href="https://instagram.com/syeda_vault">@syeda_vault</a></p><p><b>Delivery area</b><br>Rawalpindi &amp; Islamabad</p></div>
+    <form id="contact-form"><input name="name" placeholder="Your name" aria-label="Your name" required><textarea name="message" rows="4" placeholder="Tell us what you have in mind" aria-label="Your message" required></textarea><button class="btn">Send on WhatsApp</button></form>
+  </div></section>
+
+<section id="join" class="join"><h2>Join the <em>Vault list</em></h2><p>Gift ideas and new designs by email.</p><form id="signup" action="" method="post"><input type="email" name="EMAIL" placeholder="Your email" aria-label="Your email" required><button class="btn">Subscribe</button></form><p id="msg" aria-live="polite"></p></section>
+</main>
+<footer class="site">
+  <div class="cols">
+    <div><a class="logo" href="index.html">Syeda <em>Vault</em></a><p>Little treasures, made by hand and made for one person at a time.</p>
+      <div class="social"><a data-social="instagram" href="https://instagram.com/syeda_vault">Instagram</a><a data-social="whatsapp" href="#">WhatsApp</a><a data-social="facebook" href="#">Facebook</a><a data-social="tiktok" href="#">TikTok</a></div></div>
+    <div><h4>Shop</h4><a href="#shop" data-cat="Bracelets">Bracelets</a><a href="#shop" data-cat="Jewellery">Jewellery</a><a href="#shop" data-cat="Ribbon Bouquets">Ribbon bouquets</a><a href="#shop" data-cat="Bouquets">Bouquets</a><a href="#shop" data-cat="Cards &amp; Gifts">Cards &amp; gifts</a><a href="#shop" data-cat="Accessories">Accessories</a></div>
+    <div><h4>Help</h4><a href="#order">How to order</a><a href="#faq">FAQ</a><a href="#contact">Contact us</a><a href="blog.html">Gift guide</a></div>
+    <div><h4>Visit</h4><p>Rawalpindi &amp; Islamabad<br>Cash on delivery<br><a href="https://instagram.com/syeda_vault">@syeda_vault</a></p></div>
+  </div>
+  <p class="fine">© <span class="year">2026</span> Syeda Vault · Handmade gifts</p>
+</footer>
+<a class="wa-float" data-social="whatsapp" href="#" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3.5 20.5l1.3-4.2a8.5 8.5 0 1 1 3 3z"/><path fill="currentColor" d="M9 7.5c.3-.1.7-.1.9.4l.8 1.9-.7 1c.8 1.6 2 2.7 3.6 3.4l.8-.9 2 1c.1 1.2-.9 2-2 2-2.9-.2-6.700-3.700-6.700-6.600 0-1 .5-1.800 1.300-2.200z"/></svg></a>
+<script src="config.js"></script>
+<script src="products.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
