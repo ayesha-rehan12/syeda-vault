@@ -221,47 +221,45 @@
       </div>
     </section>
     <section id="join" class="join">
-  <div class="join-content">
-    <p class="tag">Stay connected</p>
-    <h2>Join the <em>Vault list</em></h2>
-    <p>Get gift ideas, new designs and special updates by email.</p>
+      <div class="join-content">
+        <p class="tag">Stay connected</p>
+        <h2>Join the <em>Vault list</em></h2>
+        <p>Get gift ideas, new designs and special updates by email.</p>
 
-    <form
-      class="vault-newsletter"
-      action="https://assets.mailerlite.com/jsonp/2892465/forms/208181750521660931/subscribe"
-      method="post"
-      target="_blank"
-    >
+        <form class="vault-newsletter"
+          action="https://assets.mailerlite.com/jsonp/2892465/forms/208181750521660931/subscribe" method="post"
+          target="_blank">
 
-      <div class="newsletter-field">
-        <label for="vault-email">Email Address</label>
-        <input
-          type="email"
-          id="vault-email"
-          name="fields[email]"
-          placeholder="Enter your email address"
-          autocomplete="email"
-          required
-        >
-      </div>
+          <div class="newsletter-field">
+            <label for="vault-email">Email Address</label>
+            <input type="email" id="vault-email" name="fields[email]" placeholder="Enter your email address"
+              autocomplete="email" required>
+          </div>
 
-      <div class="newsletter-captcha">
-        <div
-          class="g-recaptcha"
-          data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD">
+          <div class="newsletter-captcha">
+            <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD">
+            </div>
+          </div>
+
+          <input type="hidden" name="ml-submit" value="1">
+          <input type="hidden" name="anticsrf" value="true">
+
+          <button type="submit" class="newsletter-btn">
+            Subscribe
+          </button>
+
+        </form>
+        <div class="newsletter-success" id="newsletter-success" hidden>
+          <div class="success-icon">✓</div>
+          <h3>Thank You for Joining!</h3>
+          <p>
+            You've officially joined the Vault List.
+            Keep an eye on your inbox for lovely gift ideas
+            and our latest handmade creations!
+          </p>
         </div>
       </div>
-
-      <input type="hidden" name="ml-submit" value="1">
-      <input type="hidden" name="anticsrf" value="true">
-
-      <button type="submit" class="newsletter-btn">
-        Subscribe
-      </button>
-
-    </form>
-  </div>
-</section>
+    </section>
 
     <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v6332a7a4d14b62ac7a934a2e54b967a2"
       type="text/javascript"></script>
