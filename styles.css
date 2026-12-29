@@ -203,3 +203,108 @@ footer.site{background:var(--accent-dark)}footer a,footer .logo em{color:var(--g
 @media(max-width:700px){.tiles{grid-template-columns:repeat(2,1fr)}#ribbons .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card h3{font-size:1.1rem}.strip{gap:8px 24px;font-size:.64rem}}
 @media(max-width:380px){.logo{font-size:1rem;letter-spacing:.08em}}
 .credit{margin:-22px auto 28px;max-width:640px;font-size:.75rem}
+
+/* Newsletter Section */
+.join {
+  text-align: center;
+  padding: 80px 20px;
+  background: #f5f2e9;
+}
+
+.join-content {
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+.join .tag {
+  color: #567565;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.join h2 {
+  margin-bottom: 12px;
+}
+
+.join-content > p:not(.tag) {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* Newsletter Form */
+.vault-newsletter {
+  width: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.newsletter-field {
+  margin-bottom: 20px;
+}
+
+.newsletter-field label {
+  display: block;
+  margin-bottom: 9px;
+  color: #12352b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.newsletter-field input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #d5d5cc;
+  border-radius: 5px;
+  background: #fff;
+  font-family: 'Jost', sans-serif;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.newsletter-field input:focus {
+  outline: 2px solid #567565;
+  border-color: #567565;
+}
+
+/* Center Google Captcha */
+.newsletter-captcha {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 25px auto;
+  width: 100%;
+}
+
+/* Subscribe Button */
+.newsletter-btn {
+  display: block;
+  width: 100%;
+  padding: 15px 20px;
+  background: #12352b;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-family: 'Jost', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.newsletter-btn:hover {
+  background: #567565;
+}
+
+@media (max-width: 480px) {
+  .join {
+    padding: 55px 18px;
+  }
+
+  .newsletter-captcha {
+    transform: scale(0.85);
+    transform-origin: center;
+  }
+}
