@@ -308,3 +308,41 @@ footer.site{background:var(--accent-dark)}footer a,footer .logo em{color:var(--g
     transform-origin: center;
   }
 }
+
+
+.newsletter-success {
+  max-width: 430px;
+  margin: 25px auto;
+  padding: 30px 25px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px rgba(18, 53, 43, 0.08);
+}
+
+.newsletter-success[hidden] {
+  display: none;
+}
+
+.success-icon {
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e4efe7;
+  color: #12352b;
+  font-size: 28px;
+}
+
+.newsletter-success h3 {
+  color: #12352b;
+  margin-bottom: 10px;
+}
+
+.newsletter-success p {
+  color: #666;
+  line-height: 1.7;
+}
