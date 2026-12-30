@@ -346,3 +346,153 @@ footer.site{background:var(--accent-dark)}footer a,footer .logo em{color:var(--g
   color: #666;
   line-height: 1.7;
 }
+
+
+/* =================================
+   SYEDA VAULT NEWSLETTER
+================================= */
+
+.join-content {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+#mlb2-50468687 {
+  width: 100%;
+  margin: 30px auto 0;
+  display: flex;
+  justify-content: center;
+}
+
+#mlb2-50468687 .ml-form-embedWrapper {
+  background: transparent !important;
+  border: none !important;
+  width: 100% !important;
+  max-width: 420px !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+}
+
+#mlb2-50468687 .ml-form-embedBody {
+  padding: 0 !important;
+}
+
+#mlb2-50468687 .ml-form-fieldRow {
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+#mlb2-50468687 .ml-field-group {
+  text-align: left !important;
+}
+
+#mlb2-50468687 label {
+  display: block;
+  margin-bottom: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #12352b;
+}
+
+#mlb2-50468687 input[type="email"] {
+  width: 100% !important;
+  box-sizing: border-box !important;
+  padding: 15px 16px !important;
+  border: 1px solid #d8d0c4 !important;
+  border-radius: 5px !important;
+  background: #fff !important;
+  color: #12352b !important;
+  font-family: inherit !important;
+  font-size: 14px !important;
+}
+
+#mlb2-50468687 input[type="email"]:focus {
+  outline: none;
+  border-color: #12352b !important;
+}
+
+/* Center CAPTCHA */
+
+#mlb2-50468687 .ml-form-recaptcha {
+  display: flex;
+  justify-content: center;
+  float: none !important;
+  width: 100%;
+  margin: 20px auto !important;
+}
+
+/* Subscribe button */
+
+#mlb2-50468687 .ml-form-embedSubmit {
+  float: none !important;
+  width: 100% !important;
+  margin: 20px 0 !important;
+}
+
+#mlb2-50468687 .ml-form-embedSubmit button.primary {
+  width: 100% !important;
+  padding: 15px !important;
+  background: #12352b !important;
+  color: #fff !important;
+  border: 1px solid #12352b !important;
+  border-radius: 5px !important;
+  font-family: inherit !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#mlb2-50468687 .ml-form-embedSubmit button.primary:hover {
+  background: #244c3e !important;
+}
+
+/* Thank you message */
+
+#mlb2-50468687 .ml-form-successBody {
+  padding: 35px 20px !important;
+  text-align: center !important;
+}
+
+#mlb2-50468687 .ml-form-successContent {
+  text-align: center !important;
+}
+
+#mlb2-50468687 .success-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #12352b;
+  color: white;
+  font-size: 28px;
+}
+
+#mlb2-50468687 .ml-form-successContent h3 {
+  color: #12352b;
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+#mlb2-50468687 .ml-form-successContent p {
+  color: #555;
+  line-height: 1.7;
+  text-align: center !important;
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  #mlb2-50468687 .ml-form-embedWrapper {
+    max-width: 100% !important;
+  }
+
+  #mlb2-50468687 .g-recaptcha {
+    transform: scale(0.85);
+    transform-origin: center top;
+  }
+}
