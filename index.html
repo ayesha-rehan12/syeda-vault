@@ -15,6 +15,12 @@
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5ZDNNC78"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
   <!-- MailerLite Universal -->
   <script>
     (function (w, d, e, u, f, l, n) {
@@ -220,53 +226,120 @@
             required></textarea><button class="btn">Send on WhatsApp</button></form>
       </div>
     </section>
+
     <section id="join" class="join">
       <div class="join-content">
+
         <p class="tag">Stay connected</p>
+
         <h2>Join the <em>Vault list</em></h2>
+
         <p>Get gift ideas, new designs and special updates by email.</p>
 
-        <form class="vault-newsletter"
-          action="https://assets.mailerlite.com/jsonp/2892465/forms/208181750521660931/subscribe" method="post"
-          target="_blank">
+        <!-- MailerLite Newsletter Form -->
+        <div id="mlb2-50468687" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-50468687">
 
-          <div class="newsletter-field">
-            <label for="vault-email">Email Address</label>
-            <input type="email" id="vault-email" name="fields[email]" placeholder="Enter your email address"
-              autocomplete="email" required>
-          </div>
+          <div class="ml-form-align-center">
 
-          <div class="newsletter-captcha">
-            <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD">
+            <div class="ml-form-embedWrapper embedForm">
+
+              <!-- Subscription Form -->
+              <div class="ml-form-embedBody ml-form-embedBodyDefault row-form">
+
+                <form class="ml-block-form"
+                  action="https://assets.mailerlite.com/jsonp/2892465/forms/208181750521660931/subscribe" method="post"
+                  target="_blank">
+
+                  <div class="ml-form-formContent">
+
+                    <div class="ml-form-fieldRow ml-last-item">
+
+                      <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+
+                        <label for="vault-email">
+                          Email Address
+                        </label>
+
+                        <input id="vault-email" type="email" name="fields[email]" placeholder="Enter your email address"
+                          autocomplete="email" aria-label="Email Address" aria-required="true" required>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                  <!-- Google reCAPTCHA -->
+                  <div class="ml-form-recaptcha ml-validate-required">
+                    <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD">
+                    </div>
+                  </div>
+
+                  <input type="hidden" name="ml-submit" value="1">
+                  <input type="hidden" name="anticsrf" value="true">
+
+                  <!-- Subscribe Button -->
+                  <div class="ml-form-embedSubmit">
+
+                    <button type="submit" class="primary">
+                      Subscribe
+                    </button>
+
+                    <button disabled="disabled" style="display:none" type="button" class="loading">
+                      <span>Subscribing...</span>
+                    </button>
+
+                  </div>
+
+                </form>
+
+              </div>
+
+              <!-- Success Message -->
+              <div class="ml-form-successBody row-success" style="display:none">
+
+                <div class="ml-form-successContent">
+
+                  <div class="success-icon">✓</div>
+
+                  <h3>Thank You for Joining!</h3>
+
+                  <p>
+                    You've officially joined the Vault List.
+                    Keep an eye on your inbox for lovely gift ideas
+                    and our latest handmade creations!
+                  </p>
+
+                </div>
+
+              </div>
+
             </div>
           </div>
+        </div>
 
-          <input type="hidden" name="ml-submit" value="1">
-          <input type="hidden" name="anticsrf" value="true">
-
-          <button type="submit" class="newsletter-btn">
-            Subscribe
-          </button>
-
-        </form>
-
-      </div>
-      <div class="newsletter-success" id="newsletter-success" hidden>
-        <div class="success-icon">✓</div>
-        <h3>Thank You for Joining!</h3>
-        <p>
-          You've officially joined the Vault List.
-          Keep an eye on your inbox for lovely gift ideas
-          and our latest handmade creations!
-        </p>
       </div>
     </section>
 
+    <!-- Google reCAPTCHA -->
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+    <!-- MailerLite Webform Script -->
     <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v6332a7a4d14b62ac7a934a2e54b967a2"
-      type="text/javascript"></script>
+      type="text/javascript">
+      </script>
+
     <script>
-      fetch("https://assets.mailerlite.com/jsonp/2892465/forms/208181750521660931/takel")
+      function ml_webform_success_50468687() {
+        var $ = ml_jQuery || jQuery;
+
+        $('.ml-subscribe-form-50468687 .row-success').show();
+        $('.ml-subscribe-form-50468687 .row-form').hide();
+      }
+
+      fetch("https://assets.mailerlite.com/jsonp/2892465/forms/208181750521660931/takel");
     </script>
+
   </main>
   <footer class="site">
     <div class="cols">
